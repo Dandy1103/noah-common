@@ -1,0 +1,23 @@
+{
+  "name": "noah-common",
+  "version": "0.1.0",
+  "scripts": {
+    "ng": "ng",
+    "build": "ng build common",
+    "watch": "ng build common --watch --configuration development",
+    "publish": "node scripts/publish-common.mjs"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "^17.3.0",
+    "@angular/core": "^17.3.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^17.3.17",
+    "@angular/cli": "^17.3.17",
+    "@angular/compiler-cli": "^17.3.0",
+    "ng-packagr": "^17.3.0",
+    "typescript": "~5.4.2"
+  }
+}
