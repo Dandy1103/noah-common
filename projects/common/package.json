@@ -11,6 +11,12 @@
   "peerDependencies": {
     "@angular/core": "^22.0.0"
   },
+  "exports": {
+    ".": {
+      "types": "./src/public-api.ts",
+      "default": "./src/public-api.ts"
+    }
+  },
   "dependencies": {
     "tslib": "^2.3.0"
   },

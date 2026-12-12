@@ -17,9 +17,11 @@
       },
       "architect": {
         "build": {
-          "builder": "@angular-devkit/build-angular:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/common/ng-package.json"
+            "tsConfig": "projects/common/tsconfig.lib.json",
+            "outputPath": "dist/common",
+            "compilationMode": "partial"
           },
           "configurations": {
             "production": {
